@@ -1,0 +1,116 @@
+disconnect_reason,user_sentiment,customer_satisfaction,resolution_rating,conversation_topic,start_at,finish_at,created_at,resolution_status,call_category,intent,intent_type,tool_use,customer_key,latency_e2e_p50,latency_e2e_p90,latency_e2e_p95,latency_e2e_p99,transferred,task_created,intake_completed,tool_success,intent_success,ai_assisted_async,ai_full_resolution
+agent_hangup,Positive,4,10,,##########,##########,##########,resolved,Postventa,,,,,1494.5,1856.2,1903.1,1940.62,,,,,,,
+agent_hangup,Positive,5,10,,##########,##########,##########,resolved,Venta,,,,,##########,##########,##########,##########,,,,,,,
+call_transfer,Neutral,4,10,,##########,##########,##########,transferred,No_identificado,hablar_con_agente,transactional,null,,##########,##########,##########,##########,1,0,0,0,1,0,0
+call_transfer,Neutral,4,8,,##########,##########,##########,transferred,venta,envio_poliza,transactional,call_me_back,,##########,##########,##########,##########,1,0,0,1,1,0,0
+user_hangup,Neutral,4,8,,##########,##########,##########,transferred,venta,información para contratar seguro,informative,null,,1540.5,1569.7,1573.35,1576.27,0,0,0,1,1,0,1
+user_hangup,Unknown,,,,##########,##########,##########,abandoned,,,,,,,,,,,,,,,,
+user_hangup,Neutral,4,10,,##########,##########,##########,resolved,venta,send_whatsapp,transactional,send_whatsapp,,1452,1520,1528.5,1535.3,0,0,0,1,1,0,0
+call_transfer,Neutral,3,5,,##########,##########,##########,transferred,postventa,envio_poliza,transactional,null,,1910,3159.4,3423.7,3635.14,1,0,0,0,0,0,0
+call_transfer,Neutral,4,10,,##########,##########,##########,transferred,venta,venta,transactional,call_me_back,,1333,2056.2,2146.6,2218.92,1,0,0,1,1,0,0
+call_transfer,Neutral,3,4,,##########,##########,##########,transferred,venta,send_whatsapp,transactional,send_whatsapp,,##########,##########,##########,##########,1,0,0,1,0,0,0
+agent_hangup,Neutral,4,10,,##########,##########,##########,resolved,postventa,solicitud_postventa,transactional,solicitud_postventa,,2313,2767.8,2773.4,2777.88,0,1,0,1,1,1,0
+user_hangup,Unknown,,,,##########,##########,##########,abandoned,,,,,,,,,,,,,,,,
+call_transfer,Neutral,4,8,,##########,##########,##########,transferred,venta,informar_gestion_partes,informative,null,,##########,##########,##########,##########,1,0,0,0,1,0,0
+agent_hangup,Neutral,4,10,,##########,##########,##########,resolved,postventa,solicitud_postventa,transactional,solicitud_postventa,,1571,2771.8,2921.9,3041.98,0,1,0,1,1,1,0
+agent_hangup,Neutral,4,10,,##########,##########,##########,resolved,postventa,solicitud_postventa,transactional,solicitud_postventa,,##########,##########,##########,##########,0,1,0,1,1,1,0
+agent_hangup,Negative,3,10,,##########,##########,##########,resolved,postventa,solicitud_postventa,transactional,solicitud_postventa,,1518,##########,##########,##########,0,1,0,1,1,1,0
+user_hangup,Neutral,3,0,,##########,##########,##########,abandoned,No_identificado,No identificado,informative,null,,2499,2499,2499,2499,0,0,0,0,0,0,0
+call_transfer,Positive,4,10,,##########,##########,##########,transferred,venta,contratar_seguro_terceros_ampliado,transactional,call_me_back,,1573,1728.2,1747.6,1763.12,1,0,0,1,1,0,0
+user_hangup,Neutral,3,0,,##########,##########,##########,abandoned,No_identificado,seguro_de_coche,informative,null,,##########,##########,##########,##########,0,0,0,0,0,0,0
+agent_hangup,Neutral,4,10,,##########,##########,##########,resolved,postventa,solicitud_postventa,transactional,solicitud_postventa,,2415,##########,##########,##########,0,1,0,1,1,1,0
+call_transfer,Neutral,4,8,,##########,##########,##########,transferred,venta,alta seguro de coche,transactional,call_me_back,,1688,2001.6,2052.3,2092.86,1,0,0,1,1,0,0
+agent_hangup,Neutral,4,10,,##########,##########,##########,resolved,postventa,modificar_fecha_inicio,transactional,solicitud_postventa,,1852,2717.6,2825.8,2912.36,0,1,0,1,1,1,0
+agent_hangup,Neutral,4,10,,##########,##########,##########,resolved,postventa,solicitud_postventa,transactional,solicitud_postventa,,1416,##########,##########,##########,0,1,0,1,1,1,0
+call_transfer,Positive,4,10,,##########,##########,##########,transferred,venta,contratar_seguro_coche,transactional,call_me_back,,1608.5,1702.5,1714.25,1723.65,1,0,0,1,1,0,0
+user_hangup,Neutral,3,0,,##########,##########,##########,abandoned,No_identificado,no_identificado,informative,null,,,,,,0,0,0,0,0,0,0
+agent_hangup,Positive,4,10,,##########,##########,##########,resolved,Postventa,,,,,##########,2058.2,3098.6,3930.92,,,,,,,
+user_hangup,Neutral,3,0,,##########,##########,##########,unresolved,Postventa,,,,,##########,##########,##########,##########,,,,,,,
+user_hangup,Neutral,3,10,,##########,##########,##########,resolved,Postventa,,,,,2281,2342.6,2350.3,2356.46,,,,,,,
+user_hangup,Positive,4,10,,##########,##########,##########,transferred,Postventa,,,,,1782,2562.8,2590.4,2612.48,,,,,,,
+user_hangup,Unknown,,,,##########,##########,##########,abandoned,,,,,,,,,,,,,,,,
+user_hangup,Neutral,3,0,,##########,##########,##########,abandoned,No identificado,,,,,,,,,,,,,,,
+agent_hangup,Neutral,4,10,,##########,##########,##########,resolved,postventa,,transactional,solicitud_postventa,,1643,1895.5,1938.25,1972.45,0,1,0,1,1,1,0
+user_hangup,Neutral,3,0,,##########,##########,##########,abandoned,No_identificado,,informative,null,,,,,,0,0,0,0,0,0,0
+user_hangup,Neutral,3,0,,##########,##########,##########,abandoned,No_identificado,,informative,null,,,,,,0,0,0,0,0,0,0
+agent_hangup,Neutral,4,10,,##########,##########,##########,resolved,postventa,,transactional,solicitud_postventa,,##########,1585.1,1602.05,1615.61,0,1,0,1,1,1,0
+user_hangup,Positive,4,7,,##########,##########,##########,transferred,venta,,transactional,send_whatsapp,,2502,2791.6,2827.8,2856.76,0,0,0,0,0,0,0
+agent_hangup,Neutral,4,10,,##########,##########,##########,resolved,postventa,,transactional,solicitud_postventa,,##########,2406.3,2410.65,2414.13,0,1,0,1,1,1,0
+user_hangup,Neutral,3,0,,##########,##########,##########,abandoned,No_identificado,,informative,null,,1884,1884,1884,1884,0,0,0,0,0,0,0
+agent_hangup,Neutral,4,10,,##########,##########,##########,resolved,postventa,,transactional,solicitud_postventa,,1660,##########,##########,##########,0,1,0,1,1,1,0
+agent_hangup,Neutral,4,10,,##########,##########,##########,resolved,postventa,,transactional,solicitud_postventa,,1653,2273.3,2381.15,2467.43,0,1,0,1,1,1,0
+user_hangup,Unknown,,,,##########,##########,##########,abandoned,,,,,,,,,,,,,,,,
+user_hangup,Negative,3,8,,##########,##########,##########,resolved,postventa,solicitud_postventa,transactional,solicitud_postventa,,##########,4088,4419.5,4684.7,0,1,0,1,1,1,0
+agent_hangup,Neutral,4,10,,##########,##########,##########,resolved,postventa,solicitud_postventa,transactional,solicitud_postventa,,##########,##########,##########,##########,0,1,0,1,1,1,0
+agent_hangup,Neutral,4,10,,##########,##########,##########,resolved,postventa,solicitud_postventa,transactional,solicitud_postventa,,1883,3326.2,3506.6,3650.92,0,1,0,1,1,1,0
+agent_hangup,Neutral,4,10,,##########,##########,##########,resolved,postventa,solicitud_postventa,transactional,solicitud_postventa,,1920,3136.2,3671.1,4099.02,0,1,0,1,1,1,0
+agent_hangup,Neutral,4,10,,##########,##########,##########,resolved,postventa,solicitud_postventa,transactional,solicitud_postventa,,##########,2670,2838,2972.4,0,1,0,1,1,1,0
+agent_hangup,Neutral,4,10,,##########,##########,##########,resolved,postventa,consulta_siniestro,informative,listado_Aseguradoras,,1547.5,##########,##########,##########,0,0,0,1,1,0,1
+call_transfer,Neutral,4,10,,##########,##########,##########,transferred,venta,contratar_póliza,transactional,call_me_back,,1726,1906,1928.5,1946.5,1,0,0,1,1,0,0
+user_hangup,Neutral,1,0,,##########,##########,##########,abandoned,No_identificado,,informative,null,,,,,,0,0,0,0,0,0,0
+call_transfer,Neutral,4,10,,##########,##########,##########,transferred,venta,contratación_póliza,transactional,call_me_back,,1847.5,2071.1,2099.05,2121.41,1,0,0,1,1,0,0
+call_transfer,Neutral,4,10,,##########,##########,##########,transferred,postventa,transferencia_agente_viajes,transactional,call_me_back,,##########,##########,##########,##########,1,0,0,1,1,0,0
+agent_hangup,Neutral,4,10,,##########,##########,##########,resolved,postventa,solicitud_postventa,transactional,solicitud_postventa,,##########,##########,##########,##########,0,1,0,1,1,1,0
+call_transfer,Neutral,4,10,,##########,##########,##########,transferred,No_identificado,Hablar con responsable / transferencia,transactional,call_me_back,,1499.5,1503.9,1504.45,1504.89,1,0,0,1,1,0,0
+user_hangup,Unknown,,,,##########,##########,##########,abandoned,,,,,,,,,,,,,,,,
+call_transfer,Neutral,4,10,,##########,##########,##########,transferred,venta,venta,transactional,call_me_back,,2204.5,2300.1,2312.05,2321.61,1,0,0,1,1,0,0
+user_hangup,Neutral,4,8,,##########,##########,##########,resolved,postventa,solicitud_postventa,transactional,solicitud_postventa,,1903.5,2626.8,2877.4,3077.88,0,1,0,1,1,1,0
+call_transfer,Neutral,4,10,,##########,##########,##########,transferred,postventa,hablar con un agente,transactional,null,,##########,##########,##########,##########,1,0,0,1,1,0,0
+agent_hangup,Neutral,4,10,,##########,##########,##########,resolved,postventa,solicitud_postventa,transactional,solicitud_postventa,,1916,2287.2,2333.6,2370.72,0,1,0,1,1,1,0
+agent_hangup,Neutral,4,10,,##########,##########,##########,resolved,postventa,solicitud_postventa,transactional,solicitud_postventa,,1631,2553.5,2575.25,2592.65,0,1,0,1,1,1,0
+user_hangup,Neutral,3,0,,##########,##########,##########,abandoned,No_identificado,No identificado,informative,null,,,,,,0,0,0,0,0,0,0
+call_transfer,Positive,4,10,,##########,##########,##########,transferred,venta,contratar_seguro,transactional,call_me_back,,##########,##########,##########,##########,1,0,0,1,1,0,0
+call_transfer,Neutral,4,10,,##########,##########,##########,transferred,venta,contratar_seguro_coche,transactional,call_me_back,,1535.5,1683.9,1702.45,1717.29,1,0,0,1,1,0,0
+user_hangup,Neutral,3,2,,##########,##########,##########,unresolved,postventa,duplicado_recibo,transactional,null,,1250,2146.2,2383.6,2573.52,0,0,0,0,0,0,0
+agent_hangup,Neutral,4,10,,##########,##########,##########,resolved,postventa,solicitud_postventa,transactional,solicitud_postventa,,1782,2285.2,2348.1,2398.42,0,1,0,1,1,1,0
+agent_hangup,Neutral,4,10,,##########,##########,##########,resolved,postventa,solicitud_postventa,transactional,solicitud_postventa,,##########,2938.8,3027.9,3099.18,0,1,0,1,1,1,0
+agent_hangup,Neutral,4,10,,##########,##########,##########,resolved,postventa,solicitud_postventa,transactional,solicitud_postventa,,##########,##########,##########,##########,0,1,0,1,1,1,0
+agent_hangup,Neutral,4,10,,##########,##########,##########,resolved,postventa,solicitud_postventa,transactional,solicitud_postventa,,##########,1828.8,1928.4,2008.08,0,1,0,1,1,1,0
+user_hangup,Neutral,1,0,,##########,##########,##########,abandoned,No_identificado,,informative,null,,,,,,0,0,0,0,0,0,0
+agent_hangup,Neutral,4,10,,##########,##########,##########,resolved,postventa,solicitud_postventa,transactional,solicitud_postventa,,##########,##########,##########,##########,0,1,0,1,1,1,0
+agent_hangup,Neutral,4,10,,##########,##########,##########,resolved,postventa,Activación de póliza,transactional,solicitud_postventa,,1694,1933.6,1957.3,1976.26,0,1,0,1,1,1,0
+agent_hangup,Neutral,4,10,,##########,##########,##########,resolved,postventa,solicitud_postventa,transactional,solicitud_postventa,,2027,##########,##########,##########,0,1,0,1,1,1,0
+call_transfer,Neutral,4,8,,##########,##########,##########,transferred,postventa,solicitud_postventa,transactional,listado_Aseguradoras,,##########,##########,##########,##########,1,0,0,0,0,0,0
+call_transfer,Neutral,4,10,,##########,##########,##########,transferred,venta,presupuesto_seguro_coche,transactional,null,,##########,2197.9,2243.95,2280.79,1,0,0,1,1,0,0
+agent_hangup,Neutral,4,10,,##########,##########,##########,resolved,postventa,solicitud_postventa,transactional,solicitud_postventa,,1926,1931.6,1932.3,1932.86,0,1,0,1,1,1,0
+agent_hangup,Neutral,4,10,,##########,##########,##########,resolved,postventa,solicitud_postventa,transactional,solicitud_postventa,,1744,2116.8,2163.4,2200.68,0,1,0,1,1,1,0
+user_hangup,Neutral,3,0,,##########,##########,##########,abandoned,No_identificado,,informative,null,,,,,,0,0,0,0,0,0,0
+agent_hangup,Neutral,4,10,,##########,##########,##########,resolved,postventa,solicitud_postventa,transactional,solicitud_postventa,,##########,##########,##########,##########,0,1,0,1,1,1,0
+agent_hangup,Positive,4,10,,##########,##########,##########,resolved,postventa,cambio_vehiculo,transactional,cambio_vehiculo,,1528,##########,##########,##########,0,1,0,1,1,1,0
+user_hangup,Neutral,3,6,,##########,##########,##########,resolved,postventa,cancelar_póliza,informative,null,,2075,2075,2075,2075,0,0,0,0,0,0,0
+call_transfer,Neutral,4,10,,##########,##########,##########,transferred,postventa,cambio_vehiculo,transactional,cambio_vehiculo,,##########,##########,##########,##########,1,0,0,1,1,0,0
+agent_hangup,Neutral,4,10,,##########,##########,##########,resolved,postventa,solicitud_postventa,transactional,solicitud_postventa,,1754.5,2657,2932.5,3152.9,0,1,0,1,1,1,0
+call_transfer,Positive,4,10,,##########,##########,##########,transferred,venta,contratar_seguro,transactional,call_me_back,,##########,##########,##########,##########,1,0,0,1,1,0,0
+agent_hangup,Neutral,4,10,,##########,##########,##########,resolved,postventa,solicitud_postventa,transactional,solicitud_postventa,,1881,##########,##########,##########,0,1,0,1,1,1,0
+call_transfer,Neutral,4,10,,##########,##########,##########,transferred,postventa,asistencia_en_carretera,transactional,null,,1564,##########,##########,##########,1,0,0,1,1,0,0
+user_hangup,Neutral,2,0,,##########,##########,##########,abandoned,No_identificado,,informative,null,,,,,,0,0,0,0,0,0,0
+user_hangup,Neutral,3,0,,##########,##########,##########,abandoned,No_identificado,pasar_con_agente,informative,null,,1936,1936,1936,1936,0,0,0,1,0,0,0
+call_transfer,Neutral,4,10,,##########,##########,##########,transferred,venta,hablar_con_agente,transactional,call_me_back,,2042.5,##########,##########,##########,1,0,0,1,1,0,0
+user_hangup,Neutral,4,10,,##########,##########,##########,resolved,postventa,recibo,transactional,listado_Aseguradoras,,1565,##########,##########,##########,0,0,0,1,1,0,0
+call_transfer,Neutral,4,10,,##########,##########,##########,transferred,venta,venta_seguro_coche,transactional,call_me_back,,1556,1565.6,1566.8,1567.76,1,0,0,1,1,0,0
+agent_hangup,Neutral,4,8,,##########,##########,##########,resolved,postventa,informar_estado_reembolso,informative,null,,##########,3181.6,3270.8,3342.16,0,0,0,0,1,0,1
+user_hangup,Neutral,3,0,,##########,##########,##########,abandoned,No_identificado,No identificado,informative,null,,,,,,0,0,0,0,0,0,0
+call_transfer,Neutral,4,10,,##########,##########,##########,transferred,postventa,anulación,transactional,solicitud_postventa,,1870.5,2105.5,2137.75,2163.55,1,0,0,1,1,0,0
+call_transfer,Positive,4,10,,##########,##########,##########,transferred,venta,contratar_seguro,transactional,call_me_back,,1976,2281.6,2319.8,2350.36,1,0,0,1,1,0,0
+call_transfer,Neutral,4,8,,##########,##########,##########,transferred,postventa,renovacion_poliza,transactional,solicitud_postventa,,1728,1728,1728,1728,1,0,0,1,1,0,0
+user_hangup,Neutral,4,10,,##########,##########,##########,resolved,postventa,solicitud_postventa,transactional,solicitud_postventa,,1910,2322.4,2322.7,2322.94,0,1,0,1,1,1,0
+user_hangup,Neutral,3,2,,##########,##########,##########,transferred,postventa,hablar_con_agente,transactional,null,,##########,##########,##########,##########,0,0,0,0,0,0,0
+user_hangup,Neutral,3,2,,##########,##########,##########,transferred,postventa,solicitud_postventa,transactional,solicitud_postventa,,1933,##########,##########,##########,1,0,0,0,0,0,0
+agent_hangup,Neutral,4,10,,##########,##########,##########,resolved,postventa,solicitud_postventa,transactional,solicitud_postventa,,##########,1964.4,2002.2,2032.44,0,1,0,1,1,1,0
+call_transfer,Neutral,4,10,,##########,##########,##########,transferred,venta,contratar_seguro,transactional,call_me_back,,2066.5,2249.3,2272.15,2290.43,1,0,0,1,1,0,0
+call_transfer,Positive,4,10,,##########,##########,##########,transferred,venta,comparar_contratar_seguro,transactional,call_me_back,,1856.5,1913.7,1920.85,1926.57,1,0,0,1,1,0,0
+agent_hangup,Neutral,4,10,,##########,##########,##########,resolved,postventa,solicitud_postventa,transactional,solicitud_postventa,,2341,2643.4,2672.2,2695.24,0,1,0,1,1,1,0
+call_transfer,Positive,4,10,,##########,##########,##########,transferred,venta,venta_poliza,transactional,null,,##########,##########,##########,##########,1,0,0,0,1,0,0
+agent_hangup,Neutral,4,10,,##########,##########,##########,resolved,postventa,solicitud_postventa,transactional,solicitud_postventa,,1857,1885,1888.5,1891.3,0,1,0,1,1,1,0
+agent_hangup,Positive,4,10,,##########,##########,##########,resolved,venta,send_whatsapp,transactional,send_whatsapp,,1980.5,2230.5,2238.75,2245.35,0,0,0,1,1,0,0
+user_hangup,Neutral,3,0,,##########,##########,##########,abandoned,No_identificado,,informative,null,,,,,,0,0,0,0,0,0,0
+agent_hangup,Neutral,4,10,,##########,##########,##########,resolved,postventa,solicitud_postventa,transactional,solicitud_postventa,,##########,3524,3571,3608.6,0,1,0,1,1,1,0
+user_hangup,Unknown,,,,##########,##########,##########,abandoned,,,,,,,,,,,,,,,,
+call_transfer,Neutral,4,10,,##########,##########,##########,transferred,venta,presupuesto_seguro,transactional,call_me_back,,1479,1674.2,1698.6,1718.12,1,0,0,1,1,0,0
+agent_hangup,Neutral,4,10,,##########,##########,##########,resolved,postventa,solicitud_postventa,transactional,solicitud_postventa,,1823,2339.8,2404.4,2456.08,0,1,0,1,1,1,0
+agent_hangup,Neutral,4,10,,##########,##########,##########,resolved,postventa,solicitud_postventa,transactional,solicitud_postventa,,1472,##########,##########,##########,0,1,0,1,1,1,0
+user_hangup,Neutral,3,10,,##########,##########,##########,resolved,postventa,siniestro,informative,listado_Aseguradoras,,2624,2700,2709.5,2717.1,0,0,0,1,1,0,1
+user_hangup,Positive,4,10,,##########,##########,##########,resolved,venta,send_whatsapp,transactional,send_whatsapp,,1704.5,##########,##########,##########,0,0,0,1,1,0,0
+agent_hangup,Positive,4,10,,##########,##########,##########,resolved,Postventa,,,,,2150.5,2753.5,2971.75,3146.35,,,,,,,
+user_hangup,Positive,4,10,,##########,##########,##########,resolved,Postventa,,,,,1652,##########,##########,##########,,,,,,,
+user_hangup,Neutral,3,0,,##########,##########,##########,abandoned,No identificado,,,,,,,,,,,,,,,
